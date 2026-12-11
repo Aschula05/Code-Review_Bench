@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-review-bench"
+version = "1.1.0"
+description = "Deterministic rubric-based evaluation for code submissions submissions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+# No license is declared on purpose: choosing one is the repository owner's decision.
+
+[project.optional-dependencies]
+dev = ["coverage>=7", "mypy>=1.10", "ruff>=0.5"]
+
+[project.scripts]
+review-bench = "review_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+review_bench = ["py.typed"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.coverage.run]
+branch = true
+source = ["review_bench"]

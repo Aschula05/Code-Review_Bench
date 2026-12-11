@@ -1,0 +1,46 @@
+{
+  "submission_id": "sample-001",
+  "rubric_version": "1.0",
+  "weighted_score": 81.5,
+  "outcome": "acceptable",
+  "blocking_issue": false,
+  "criteria": [
+    {
+      "criterion": "correctness",
+      "label": "Functional correctness",
+      "score": 4.5,
+      "weight": 0.35,
+      "weighted_points": 31.5
+    },
+    {
+      "criterion": "edge_cases",
+      "label": "Edge-case handling",
+      "score": 4.0,
+      "weight": 0.2,
+      "weighted_points": 16.0
+    },
+    {
+      "criterion": "readability",
+      "label": "Readability and maintainability",
+      "score": 4.0,
+      "weight": 0.15,
+      "weighted_points": 12.0
+    },
+    {
+      "criterion": "testing",
+      "label": "Test quality",
+      "score": 3.5,
+      "weight": 0.2,
+      "weighted_points": 14.0
+    },
+    {
+      "criterion": "explanation",
+      "label": "Technical explanation",
+      "score": 4.0,
+      "weight": 0.1,
+      "weighted_points": 8.0
+    }
+  ],
+  "reviewer_notes": "Clear approach; add a test for empty input and document expected complexity.",
+  "decision_policy": "Advisory score only; a qualified human reviewer makes the final decision."
+}

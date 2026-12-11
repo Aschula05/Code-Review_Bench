@@ -1,0 +1,12 @@
+{
+  "submission_id": "sample-001",
+  "scores": {
+    "correctness": 4.5,
+    "edge_cases": 4,
+    "readability": 4,
+    "testing": 3.5,
+    "explanation": 4
+  },
+  "blocking_issue": false,
+  "reviewer_notes": "Clear approach; add a test for empty input and document expected complexity."
+}
